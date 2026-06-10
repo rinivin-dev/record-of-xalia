@@ -14,7 +14,7 @@
   "MenuBackgroundDisplayMode": "Default",
   "MenuBackgroundFrameInterval": 50,
   "IntroImages": [],
-  "UpdateUrl": https://github.com/rinivin-dev/record-of-xalia/blob/master/update.json,
+  "UpdateUrl": "https://raw.githubusercontent.com/rinivin-dev/record-of-xalia/refs/heads/master/update.json",
   "MouseCursor": null,
   "MusicFadeTimer": 1500,
   "FadeDurationMs": 3000.0,
